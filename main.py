@@ -34,6 +34,7 @@ def annualized_volatility(returns):
 def sharpe_ratio(returns, risk_free=0.0):
     return (annualized_return(returns) - risk_free) / annualized_volatility(returns)
 
+
 def drawdown(prices):
     running_peak = prices.cummax()
     return prices / running_peak - 1
