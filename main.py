@@ -81,6 +81,7 @@ def plot_dashboard(prices):
 
     plt.tight_layout()
     plt.show()
+    
 def main():
     parser = argparse.ArgumentParser(description="Simple stock data explorer")
     parser.add_argument("tickers", nargs="*", help="e.g. AVGO, NVDA, AAOI")
