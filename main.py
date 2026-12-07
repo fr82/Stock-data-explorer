@@ -58,7 +58,6 @@ def plot_dashboard(prices):
     # Rolling 30-day volatility, annualized
     rolling_vol = rets.rolling(30).std() * np.sqrt(TRADING_DAYS)
     rolling_vol.plot(ax=axes[0, 1], title="Rolling 30-Day Volatility (annualized)")
-
     # Drawdowns
     drawdown(prices).plot(ax=axes[1, 0], title="Drawdown from Peak")
     axes[1, 0].set_ylabel("Drawdown")
